@@ -137,8 +137,11 @@ STATIC_URL = 'static/'
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 ALLOWED_HOSTS = [
-    "ulrshorner.vercel.app",
-    ".vercel.app",
-    "localhost",
-    "127.0.0.1",
+    'va-3-ghpo.onrender.com',
+    'ulrshorner.vercel.app',
+    '.vercel.app',
+    'localhost',
+    '127.0.0.1',
 ]
+
+DEBUG = False
